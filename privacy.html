@@ -1,6 +1,7 @@
 <!doctype html>
 <!--
   Published 9 December 2026 at https://fishandchefsgame.com/privacy.html. No placeholders left.
+  Corrected 20 December 2026 (owner's yes that day; docs/store/privacy-corrections-proposal.md, decision A).
   When the text changes: edit this file in place, change the "Last updated" date, keep the address.
   Source text: docs/store/privacy-policy.md (Build A: the closed test, no internet co-op). See docs/store/site/README.md.
 -->
@@ -101,7 +102,7 @@ mark.placeholder {
 <h1>Fish &amp; Chefs — Privacy Policy</h1>
 
 <section>
-<p class="updated">Last updated: 9 December 2026</p>
+<p class="updated">Last updated: 20 December 2026</p>
 <p>This privacy policy is for the mobile game <strong>Fish &amp; Chefs</strong>, published on Google Play by <strong>filips</strong> ("we", "us"). It explains what the game does with information about you. The short version: <strong>the game doesn't collect anything about you, has no ads and no accounts, and keeps your progress on your phone.</strong> The one exception is playing together over the internet, explained below.</p>
 </section>
 
@@ -116,24 +117,25 @@ mark.placeholder {
   <li><strong>No accounts.</strong> You never sign up, log in or give us your name or email address.</li>
   <li><strong>No ads and no tracking.</strong> There is no advertising, no advertising ID, no analytics and no tracking of what you do in the game.</li>
   <li><strong>No permissions to your personal things.</strong> The game doesn't ask for your location, contacts, photos, microphone or files.</li>
-  <li><strong>Your progress stays on your phone.</strong></li>
+  <li><strong>Your progress is saved on your phone.</strong> We never get a copy.</li>
   <li><strong>Purchases are handled by Google Play.</strong> We never see your payment details.</li>
   <li><strong>Online co-op</strong> sends your connection's IP address and a random ID to Unity, the company whose service connects the phones. Nothing else. It is offered from age 13, after the game asks for a month and year of birth.</li>
-  <li><strong>Children can play.</strong> Playing alone and on the same Wi-Fi sends nothing at all, at any age.</li>
+  <li><strong>Children can play.</strong> Playing alone sends nothing at all. Playing together on the same Wi-Fi sends game data between the phones in the room and to nobody else.</li>
 </ul>
 </section>
 
 <section>
 <h2>What stays on your phone</h2>
-<p>The game saves your progress (your restaurant, your town, your settings and whether you have unlocked the full game) in the game's own storage on your phone. It is not sent to us or anyone else. If you uninstall the game or clear its data, your progress is deleted. We can't restore it, because we never had a copy.</p>
+<p>The game saves your progress (your restaurant, your town, your settings and whether you have unlocked the full game) in the game's own folder on your phone. It also keeps a short log of the days you played, which is used only if you choose to send a bug report. None of this is sent to us. If you uninstall the game or clear its data, it is deleted from the phone, and we can't restore it, because we never had a copy.</p>
+<p>If your phone's own backup is switched on, Android may include the game's files in the backup kept in your Google account. That is between your phone and Google; we can't see it.</p>
 <p>If you open online play, the game asks for a month and year of birth. It works out on the phone whether you are 13 or over and keeps <strong>only that yes or no</strong>, so it doesn't ask again. The month and year themselves are not kept, and nothing about the answer is sent to us or to anyone.</p>
 </section>
 
 <section>
 <h2>What the game sends, and to whom</h2>
 <p><strong>Playing alone:</strong> nothing. The game works without an internet connection.</p>
-<p><strong>Playing together on the same Wi-Fi:</strong> the phones talk to each other directly over your local network. They exchange what happens in the game (where each chef is, what they pick up) and the phones' local network addresses. None of it goes to us or to any company.</p>
-<p><strong>Reporting a bug from a test version:</strong> test versions of the game have a "Report a bug" button. If you use it, the game packs one file: what you wrote; from the last 30 seconds of play, pictures of the game screen, where the characters stood, your taps and how smoothly the game ran; your saved game, the shift you were playing and a log of the days you played; your game settings, such as the language and left-handed controls; and your phone's model, Android version and screen size. The game shows you this list first. The file leaves your phone only if you then tap Send and pick an app, such as your email, to send it with. Nothing is sent on its own, and the version of the game on sale has no such button.</p>
+<p><strong>Playing together on the same Wi-Fi:</strong> the phones talk to each other directly over your local network. To find the host, the joining phone sends the kitchen's code to the devices on the same Wi-Fi; only the host answers. The host's phone then sends its kitchen to the friends' phones (the restaurant, its progress and what happens in the game) so everyone plays in the same place, and each friend's phone keeps that copy so the day can go on after a break. The phones also exchange their local network addresses and two random numbers that let a phone find its seat again. There are no names. None of it goes to us or to any company.</p>
+<p><strong>Reporting a bug from a test version:</strong> test versions of the game have a "Report a bug" button. If you use it, the game packs one file: what you wrote; small pictures of the game screen from the last 10 seconds; from the last 30 seconds, where the characters stood, your taps and how smoothly the game ran; what was pressed in the shift you were playing; your saved game as it was that morning and at the start of the shift; the game's log of the days you have played; your game settings; and your phone's model, Android version and screen size. The game shows you this list first. The file leaves your phone only if you then tap Send and pick an app to send it with. In an email app our address is filled in; please check it before you send. Nothing is sent on its own, and the version of the game on sale has no such button.</p>
 <p><strong>Playing together over the internet:</strong> <em class="notice">Online play is not in the current version of the game. This section describes how it will work when it arrives.</em> Online play is offered to players aged 13 and over (see "Children"). To connect phones in different places, the game uses <strong>Unity Relay</strong>, a service run by Unity Technologies on our behalf. Nothing is sent to Unity until you choose to host or join a kitchen online. When you do:</p>
 <ul>
   <li>The game signs in to Unity <strong>anonymously</strong>: Unity gives your copy of the game a random player ID. It is not linked to your name, email or Google account.</li>
@@ -154,7 +156,7 @@ mark.placeholder {
 <ul>
   <li><strong>On your phone:</strong> until you delete the game or its data.</li>
   <li><strong>At Unity, for online co-op:</strong> Unity keeps the IP address and the player ID for its Relay service for 30 days. The anonymous player ID itself stays with Unity until it is deleted (see below).</li>
-  <li><strong>With us:</strong> we hold nothing about you, except emails you send us and any bug report you chose to send from a test version. We keep an email only as long as needed to answer it, and a bug report until the fault is fixed.</li>
+  <li><strong>With us:</strong> we hold nothing about players. If you write to us, we keep the email only as long as needed to answer it. If you send a bug report from a test version, we keep it until the fault is fixed. If you joined a test, the email address you gave to be invited is kept in Google Play's tester list and in the developer's notes until the test ends.</li>
 </ul>
 </section>
 
@@ -162,31 +164,26 @@ mark.placeholder {
 <h2>Deleting it</h2>
 <ul>
   <li>Uninstall the game, or clear its data in your phone's settings, to delete everything stored on the phone.</li>
-  <li>To delete your anonymous online player ID at Unity, use <strong>Settings &gt; Forget my online ID</strong> in the game, or email us at <strong><a href="mailto:hello@fishandchefsgame.com">hello@fishandchefsgame.com</a></strong> with the <strong>online ID shown in Settings</strong> and we will ask Unity to delete it and tell you when it is done.</li>
+  <li>Online play is not in the game yet, so there is no online ID to delete. When online play arrives, this page will say how to delete it.</li>
   <li>To delete an email conversation with us, or a bug report you sent us, ask us by email.</li>
 </ul>
 </section>
 
 <section>
 <h2>Keeping it safe</h2>
-<p>The game doesn't send personal information to us at all. Unity encrypts the data of its Relay service while it travels. On your phone, your save is kept in the game's private storage, which other apps can't read.</p>
+<p>The game doesn't send personal information to us at all. On your phone, your save is kept in the game's own folder. Current versions of Android keep other apps out of it.</p>
 </section>
 
 <section>
 <h2>Children</h2>
 <p>Fish &amp; Chefs is a game for everyone, children included.</p>
 <ul>
-  <li><strong>Playing alone, or with friends on the same Wi-Fi,</strong> sends nothing to us or to anyone else, at any age.</li>
+  <li><strong>Playing alone</strong> sends nothing at all. <strong>Playing with friends on the same Wi-Fi</strong> sends game data between the phones in the room, and nothing to us or to any company, at any age.</li>
   <li><strong>Playing with friends over the internet</strong> is offered only to players aged 13 and over. Before it, the game asks for a month and year of birth on that phone, keeps only a yes or no there, and sends the answer nowhere. If the answer is under 13, online play is not offered on that phone.</li>
   <li>We never ask a child for a name, email address, photo or any contact details, and the game has no chat.</li>
   <li>The one-time purchase is made through Google Play, under the settings of the Google account on the phone.</li>
 </ul>
-<p><strong>For parents and guardians.</strong> If you think your child under 13 has played online (for example, after entering a different birth date), you can:</p>
-<ul>
-  <li>open <strong>Settings &gt; Forget my online ID</strong> in the game on your child's phone: it deletes the random player ID at Unity and on the phone; or</li>
-  <li>email us at <strong><a href="mailto:hello@fishandchefsgame.com">hello@fishandchefsgame.com</a></strong> with the <strong>online ID shown in Settings</strong>, and we will ask Unity to delete the player ID and the connection data linked to it, and tell you when it is done.</li>
-</ul>
-<p>You can also ask us whether we hold any information about your child (we don't, apart from any emails you send us) and ask us to delete those emails. Clearing the game's data or uninstalling it deletes everything stored on the phone.</p>
+<p><strong>For parents and guardians.</strong> You can ask us whether we hold any information about your child (we don't, apart from any emails you send us) and ask us to delete those emails. Clearing the game's data or uninstalling it deletes everything stored on the phone.</p>
 </section>
 
 <section>
